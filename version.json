@@ -1,8 +1,8 @@
 {
   "versionCode": 1,
   "version": "dev 0.0.1",
-  "downloadUrl": "https://github.com/LYltin/SolemnCraftLauncher/releases/download/dev-0.0.1/Solemn.Craft.Launcher.exe",
-  "sha256": "a41b3bf2c197710f59b60d8a07f165e64aa85bb177ae62a4b01400ee90b00f92",
+  "downloadUrl": "https://github.com/LYltin/SolemnCraftLauncher/releases/download/dev-0.0.2/Solemn.Craft.Launcher.exe",
+  "sha256": "ad9b89bc953199285ee2f77bf2998ec31ef13536867c3350349de6f78ee61c74",
   "changelog": "增加版本更新检测",
   "preRelease": true
 }
